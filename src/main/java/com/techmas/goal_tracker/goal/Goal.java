@@ -1,5 +1,10 @@
 package com.techmas.goal_tracker.goal;
 
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
+import jakarta.persistence.*;
+
+import java.time.Instant;
+
 // What a goal is: three pieces of data, a way to create one,
 // and ways to read and change each piece.
 public class Goal {
