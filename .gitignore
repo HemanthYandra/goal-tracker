@@ -34,3 +34,6 @@ build/
 
 ### H2 database files ###
 data/
+
+### Local settings: passwords and IDs, never commit them ###
+local.properties
